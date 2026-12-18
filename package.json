@@ -1,5 +1,6 @@
 {
   "name": "Telegram-Plugin",
+  "version": "1.4.0",
   "type": "module",
   "author": "TimeRainStarSky",
   "dependencies": {
